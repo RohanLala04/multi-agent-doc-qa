@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+vectorstore/
+logs/
+eval_report.json
+.env
+*.egg-info/
+dist/
+build/
